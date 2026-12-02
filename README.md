@@ -1,17 +1,17 @@
 # 🩸 Hotel of Damnation
-### A 2D Horror Platformer | Cookie: Climb for Survival
+### A 2D Horror Platformer | Kukie: Climb for Survival
 
 > *Escape the hotel. Outrun the nightmare. Reach the rooftop.*
 
 ## 📖 About the Game
 
-In the middle of a monster outbreak, Oslo gets trapped in the basement of the hotel where he works. His only chance of survival is to climb his way to the rooftop, where a rescue helicopter awaits.
+In the middle of a monster outbreak, Kukie gets trapped in the basement of the hotel where he works. His only chance of survival is to climb his way to the rooftop, where a rescue helicopter awaits.
 
-But escape won't be easy. As Oslo makes his way through the ruined hotel, a massive creature slowly rises from the depths, determined to make him its next meal.
+But escape won't be easy. As Kukie makes his way through the ruined hotel, a massive creature slowly rises from the depths, determined to make him its next meal.
 
 With danger lurking in the darkness, every jump could be his last.
 
-**Will Oslo escape the nightmare, or become the monster's next victim?**
+**Will Kukie escape the nightmare, or become the monster's next victim?**
 
 ## 🎮 Gameplay & Features
 
@@ -44,7 +44,7 @@ The journey is far from over. More floors, new threats, and additional challenge
 
 - **Shadow Stalker** — A supernatural enemy with unique behavior and interactions.
 - **Additional Floors** — Expand the hotel with new environments and challenges.
-- **New Obstacles & Enemies** — Introduce more threats as Oslo climbs higher.
+- **New Obstacles & Enemies** — Introduce more threats as Kukie climbs higher.
 - **Expanded Progression** — Continue developing the journey toward the rooftop escape.
 
 ## 🕹️ Controls
@@ -105,10 +105,13 @@ Developed as a game development project.
 **Project Name:** Hotel of Damnation  
 **Game Title:** Hotel of Damnation  
 **Genre:** 2D Horror Platformer
+
 **2D Asset Designer** : Najwa Azahra Putri
+
 **Level Designer** : Syifa Nafisa & Melvina Chairany Risdiyana
+
 **C# Programmer** : Dara Dwi Hidayat
 
 ---
 
-*Every floor brings Oslo closer to escape—and closer to whatever is chasing him.*
+*Every floor brings Kukie closer to escape—and closer to whatever is chasing him.*
