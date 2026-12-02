@@ -1,5 +1,5 @@
 # 🩸 Hotel of Damnation
-### A 2D Horror Platformer | Oslo: Climb for Survival
+### A 2D Horror Platformer | Cookie: Climb for Survival
 
 > *Escape the hotel. Outrun the nightmare. Reach the rooftop.*
 
